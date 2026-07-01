@@ -1,3 +1,4 @@
 # learning-git
-this is my 2nd repository 
-Author - Bandhan Saha
+this is my 2nd repository.
+<br>
+Author - Bandhan Saha.
